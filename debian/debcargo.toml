@@ -1,2 +1,3 @@
 overlay = "."
 uploaders = ["Claudius Heine <ch@denx.de>"]
+collapse_features = true # make upcoming default of debcargo explicit since this crate is currently not split

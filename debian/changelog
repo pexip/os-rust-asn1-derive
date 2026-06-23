@@ -1,3 +1,10 @@
+rust-asn1-derive (0.24.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package asn1_derive 0.24.1 from crates.io using debcargo 2.8.2
+
+ -- Colin Watson <cjwatson@debian.org>  Tue, 23 Jun 2026 11:23:13 +0100
+
 rust-asn1-derive (0.23.0-2) unstable; urgency=medium
 
   * Team upload.
