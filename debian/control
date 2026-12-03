@@ -18,6 +18,7 @@ Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/asn1-derive]
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/asn1-derive
 Homepage: https://github.com/alex/rust-asn1
 X-Cargo-Crate: asn1_derive
+XS-Pexip-Upstream: http://ftp.debian.org/debian/ forky
 
 Package: librust-asn1-derive-dev
 Architecture: any
